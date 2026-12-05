@@ -2943,16 +2943,16 @@
         },
         {
             "name": "paragonie/sodium_compat",
-            "version": "v2.6.0",
+            "version": "v2.6.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/paragonie/sodium_compat.git",
-                "reference": "3f1ee77cc481eeebdbd562dc21da33eaf994cc24"
+                "reference": "ad6a71286e641f051f835fa187caee2b8d6ceca3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/paragonie/sodium_compat/zipball/3f1ee77cc481eeebdbd562dc21da33eaf994cc24",
-                "reference": "3f1ee77cc481eeebdbd562dc21da33eaf994cc24",
+                "url": "https://api.github.com/repos/paragonie/sodium_compat/zipball/ad6a71286e641f051f835fa187caee2b8d6ceca3",
+                "reference": "ad6a71286e641f051f835fa187caee2b8d6ceca3",
                 "shasum": ""
             },
             "require": {
@@ -3033,10 +3033,10 @@
             ],
             "support": {
                 "issues": "https://github.com/paragonie/sodium_compat/issues",
-                "source": "https://github.com/paragonie/sodium_compat/tree/v2.6.0"
+                "source": "https://github.com/paragonie/sodium_compat/tree/v2.6.1"
             },
-            "time": "2026-11-20T07:37:02+00:00",
-            "published-time": "2026-11-20T08:05:36+00:00"
+            "time": "2026-12-04T15:27:20+00:00",
+            "published-time": "2026-12-04T15:30:04+00:00"
         },
         {
             "name": "phpoption/phpoption",
@@ -4420,16 +4420,16 @@
         },
         {
             "name": "revolution/laravel-copilot-sdk",
-            "version": "2.0.7",
+            "version": "2.0.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/invokable/laravel-copilot-sdk.git",
-                "reference": "c6ce19935acbded53e1150d5bd881772995073a9"
+                "reference": "e5715efb1d02a24beb5256f946a14eb15bc9feac"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/invokable/laravel-copilot-sdk/zipball/c6ce19935acbded53e1150d5bd881772995073a9",
-                "reference": "c6ce19935acbded53e1150d5bd881772995073a9",
+                "url": "https://api.github.com/repos/invokable/laravel-copilot-sdk/zipball/e5715efb1d02a24beb5256f946a14eb15bc9feac",
+                "reference": "e5715efb1d02a24beb5256f946a14eb15bc9feac",
                 "shasum": ""
             },
             "require": {
@@ -4488,7 +4488,7 @@
             ],
             "support": {
                 "issues": "https://github.com/invokable/laravel-copilot-sdk/issues",
-                "source": "https://github.com/invokable/laravel-copilot-sdk/tree/2.0.7"
+                "source": "https://github.com/invokable/laravel-copilot-sdk/tree/2.0.8"
             },
             "funding": [
                 {
@@ -4496,8 +4496,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-04T00:16:19+00:00",
-            "published-time": "2026-12-04T00:54:34+00:00"
+            "time": "2026-12-05T02:33:31+00:00",
+            "published-time": "2026-12-05T02:52:25+00:00"
         },
         {
             "name": "revolution/laravel-nostr",
