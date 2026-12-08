@@ -43,7 +43,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN }}
-          COPILOT_PATH: 'gh copilot'
+          COPILOT_CLI_PATH: 'gh copilot'
           COPILOT_MODEL: 'gpt-6-luna'
           NOSTR_SK: ${{ secrets.NOSTR_SK }}
           NOSTR_API_BASE: ${{ secrets.NOSTR_API_BASE }}
